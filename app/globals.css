@@ -1,8 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet');
+
 @import "tailwindcss";
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --font-luxury-display:  "Oswald", sans-serif;
+  --font-luxury-body: 'Lora', serif;
+}
+
+.span1 {
+  font-style: normal;
 }
 
 @theme inline {
